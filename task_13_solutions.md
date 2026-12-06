@@ -429,7 +429,7 @@ class StatusBadge extends StatelessWidget {
       OrderStatus.waiting => Colors.orange,
       OrderStatus.canceled => Colors.red,
     };
-    return Chip(label: Text(status.name), backgroundColor: color.shade100);
+    return Chip(label: Text(status.name), backgroundColor: color.withValues(alpha: .12));
   }
 }
 ```
